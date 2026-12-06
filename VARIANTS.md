@@ -75,3 +75,15 @@ branch a personality. Weakness: the punchline is a shrug, not a consequence.
 - Criterion 4: 67 characters, three beats, zero padding.
 - Criterion 5: denial + mess left for Monday, with the relief of logging
   off baked into the last beat.
+
+## Revision (2026-12-06, per jury recommendation)
+
+Jury gate passed (~80%) but V1 lost pairwise to 3 variants: the third clause
+"log off for three days" restated the prompt premise and explained its own
+joke (jury criterion 4 weakest, 74%). Fix: keep beats 1–2, replace the
+third clause with V5's non-explanatory "Monday me" kicker:
+
+**V1-revised (FINAL): "rename: crash to feature, close ticket #482, good luck Monday me" — 64 chars.**
+
+Same three-beat reversal; the kicker now hands the mess to Monday me
+instead of narrating the log-off. V1–V10 above are kept as-is for the record.
